@@ -13,6 +13,7 @@ const navigation = {
     { name: 'Articles', href: '/articles' },
     { name: 'Livres & chroniques', href: '/livres' },
     { name: 'Citations', href: '/citations' },
+    { name: 'Événements', href: '/evenements' },
     { name: 'Galerie 3D', href: '/galerie' },
   ],
   podcast: [
