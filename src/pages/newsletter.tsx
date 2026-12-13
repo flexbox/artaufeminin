@@ -44,7 +44,7 @@ function SignupForm({ id, dark = false }: { id: string; dark?: boolean }) {
       >
         <p className="font-display text-2xl font-light">Merci, c'est noté !</p>
         <p className={`mt-2 text-sm leading-relaxed ${muted}`}>
-          Le prochain email arrive au début du mois. Pour ne pas le manquer,
+          La prochaine lettre arrive au début du mois. Pour ne pas le manquer,
           ajoutez notre adresse à vos contacts et jetez un œil à l'onglet «
           Promotions » ou aux spams.
         </p>
@@ -82,7 +82,7 @@ function SignupForm({ id, dark = false }: { id: string; dark?: boolean }) {
               : 'whitespace-nowrap border border-neutral-900 bg-neutral-900 px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-colors hover:bg-neutral-700 disabled:opacity-60'
           }
         >
-          {status === 'loading' ? 'Un instant…' : "Je m'abonne"}
+          {status === 'loading' ? 'Un instant…' : 'Recevoir les lettres'}
         </button>
       </div>
 
@@ -96,8 +96,8 @@ function SignupForm({ id, dark = false }: { id: string; dark?: boolean }) {
       )}
 
       <p className={`mt-3 text-xs leading-relaxed ${muted}`}>
-        Gratuit · 1 email par mois · désinscription en un clic. Votre adresse ne
-        sert qu'à la newsletter (
+        Gratuit · 1 lettre par mois · désinscription en un clic. Votre adresse
+        ne sert qu'aux lettres (
         <Link
           to="/politique-confidentialite"
           className="underline underline-offset-2"
@@ -112,20 +112,20 @@ function SignupForm({ id, dark = false }: { id: string; dark?: boolean }) {
 
 const PROGRAMME = [
   {
-    label: 'Un portrait',
-    desc: "Une femme artiste que l'histoire de l'art a oubliée, racontée en quelques minutes de lecture.",
+    label: 'Mes réflexions',
+    desc: "Ce que l'art me fait penser ce mois-ci : une œuvre, une question, une idée qui ne me lâche pas.",
   },
   {
-    label: 'Le podcast',
-    desc: 'Les nouveaux épisodes du mois, pour les écouter dès leur sortie.',
+    label: 'Les artistes',
+    desc: "Celles que je découvre, celles que j'aime, et les artistes de la prochaine exposition, avant tout le monde.",
   },
   {
-    label: 'Des idées de lecture',
-    desc: 'Livres, films et expositions à ne pas manquer, choisis pour vous.',
+    label: 'La Galerie en coulisses',
+    desc: "La préparation de l'exposition « Sororité » (25 janvier – 25 février 2027), de l'intérieur.",
   },
   {
-    label: 'Les coulisses de la Galerie',
-    desc: "L'exposition « Sororité » (25 janvier – 25 février 2027) en avant-première.",
+    label: 'Mes découvertes',
+    desc: "Un livre, un film, un épisode du podcast : ce qui m'a marquée et que j'ai envie de partager.",
   },
 ];
 
@@ -136,16 +136,16 @@ export default function NewsletterPage(): ReactElement {
       <section className="border-b border-neutral-200">
         <div className="mx-auto max-w-2xl px-6 py-16 text-center lg:py-24">
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-neutral-500">
-            Newsletter gratuite · 1 email par mois
+            Les lettres d'ART AU FÉMININ · une par mois
           </p>
           <h1 className="font-display text-4xl font-light leading-tight text-neutral-900 md:text-5xl lg:text-6xl">
-            Une femme artiste <br />
-            <span className="italic">chaque mois dans votre boîte mail</span>
+            Une lettre par mois, <br />
+            <span className="italic">pour regarder l'art autrement</span>
           </h1>
           <p className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-neutral-600 md:text-lg">
-            Peintres, sculptrices, photographes : chaque mois, je vous raconte
-            l'histoire d'une artiste que les livres ont oubliée. Cinq minutes de
-            lecture, et l'envie d'en savoir plus.
+            Chaque mois, je vous écris. Mes idées, les artistes qui
+            m'accompagnent, la Galerie et sa prochaine exposition : une lettre à
+            lire tranquillement, comme on ouvre un courrier.
           </p>
 
           <div className="mx-auto mt-10 max-w-lg text-left">
@@ -162,7 +162,7 @@ export default function NewsletterPage(): ReactElement {
       {/* ── CE QUE VOUS RECEVREZ ────────────────────────────────────── */}
       <section className="mx-auto max-w-3xl px-6 py-16 lg:px-0">
         <h2 className="mb-8 text-center font-display text-3xl font-light text-neutral-900">
-          Dans chaque email
+          Ce que je vous écris
         </h2>
         <div className="grid grid-cols-1 gap-px border border-neutral-200 bg-neutral-200 sm:grid-cols-2">
           {PROGRAMME.map(({ label, desc }) => (
@@ -198,7 +198,7 @@ export default function NewsletterPage(): ReactElement {
       <section className="bg-neutral-900 py-16">
         <div className="mx-auto max-w-lg px-6">
           <h2 className="text-center font-display text-3xl font-light leading-tight text-white">
-            Votre prochaine artiste vous attend
+            La prochaine lettre vous attend
           </h2>
           <p className="mb-8 mt-3 text-center text-sm text-white/70">
             Une adresse email, c'est tout ce qu'il faut.
@@ -210,7 +210,7 @@ export default function NewsletterPage(): ReactElement {
       {/* ── EXPLORER ────────────────────────────────────────────────── */}
       <section className="mx-auto mb-20 mt-12 max-w-3xl px-6 text-center lg:px-0">
         <p className="mb-6 text-sm text-neutral-600">
-          En attendant le prochain email :
+          En attendant la prochaine lettre :
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           {[
@@ -234,8 +234,8 @@ export default function NewsletterPage(): ReactElement {
 
 export const Head = ({ location }: { location: { pathname: string } }) => (
   <SEO
-    title="Newsletter gratuite sur les femmes artistes — ART AU FÉMININ"
-    description="Chaque mois, le portrait d'une femme artiste oubliée, les nouveaux épisodes du podcast et des idées de lecture. Gratuit, 1 email par mois."
+    title="Les lettres d'ART AU FÉMININ — newsletter sur les femmes artistes"
+    description="Une lettre par mois sur l'art et les femmes artistes : réflexions, coulisses de la Galerie, artistes de la prochaine exposition. Gratuit."
     url={`https://artaufeminin.fr${location.pathname}`}
   />
 );
